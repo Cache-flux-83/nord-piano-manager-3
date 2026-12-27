@@ -62,3 +62,4 @@ Adopt a naming convention in week one and never bend it. Something like show, po
 Nord and Nord Stage are trademarks of Clavia Digital Musical Instruments AB. Nord Piano Manager 3 works with Nord stage pianos but is not published by Clavia. Windows 10 and Windows 11 are trademarks of Microsoft Corporation.
 
 <!-- m:376711dade -->
+
